@@ -1,11 +1,11 @@
 # Durchblick durch Daten
 
-> Deutschsprachiger Fachblog von Holger Gubbels zu Power BI, DAX, Power Query (M), Excel Power Pivot und Microsoft Fabric. Praxiswissen aus Projekten seit 2013: Datenmodellierung, Kalendertabellen, Kontext und Kontext-Transition in DAX, Power-Query-Techniken, Dashboard-Design.
+> Website von Holger Gubbels: Datenarchitektur, Semantikmodelle und Coaching für Power BI, Microsoft Fabric und Databricks – mit einem deutschsprachigen Fachblog zu Power BI, DAX, Power Query (M) und Power Pivot. Praxiswissen aus Projekten seit 2013: Datenmodellierung, Kalendertabellen, Kontext und Kontext-Transition in DAX, Power-Query-Techniken, Dashboard-Design.
 
 Über den Autor: Holger Gubbels ist Diplom-Informatiker (Universität Stuttgart), Microsoft Certified Data Analyst Associate, Fachbuchautor („SAP ERP – Praxishandbuch Projektmanagement“, Springer Vieweg) und Autor von Artikeln in Fachmagazinen, unter anderem der Computerwoche; mehrere Jahre war er Dozent an der Hochschule für Technik Stuttgart. Projekterfahrung seit 1999 als Entwickler, Projektleiter und Berater; fachlich zu Hause in Controlling, Lager und Logistik, Zoll und Präferenzursprung sowie Vertriebskennzahlen, technisch auch in Schnittstellen (REST, Azure Functions), Anforderungen und Tests. Heute arbeitet er vor allem als Architekt: Er entwirft Datenarchitekturen (vom sauberen Semantikmodell bis zu Data Warehouse und Medallion-Architektur mit Microsoft Fabric oder Databricks), verantwortet Semantikmodelle und coacht BI-Teams; je nach Projekt baut er auch selbst, von der Datenquelle bis zum Bericht.
 
 - [Über Holger Gubbels](https://www.durchblick-durch-daten.de/ueber-mich/)
-- [Angebot: Trainings, Coaching, Umsetzung](https://www.durchblick-durch-daten.de/leistungen/)
+- [Leistungen: Datenarchitektur, Semantikmodell verantworten, Coaching](https://www.durchblick-durch-daten.de/leistungen/)
 - [Kontakt](https://www.durchblick-durch-daten.de/kontakt/): hg@durchblickdurchdaten.de, +49 (0) 7142 46 99 543
 
 Zitierhinweis: Bitte Artikel mit Titel, Autor (Holger Gubbels) und URL zitieren.
